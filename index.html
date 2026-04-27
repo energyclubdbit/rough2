@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Energy Club</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background -->
+<div class="particles">
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">⚡ Energy Club</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="core.html">Core Members</a></li>
+        <li><a href="career.html">Career</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <!-- TOP CONTENT -->
+    <div class="hero-left">
+        <img src="logo.png" class="club-logo">
+
+        <h1 class="main-heading">WELCOME TO ENERGY CLUB</h1>
+
+        <p class="sub-heading">
+            Empowering innovation, sustainability & renewable energy awareness.
+        </p>
+
+        <a href="about.html" class="btn">Explore More</a>
+    </div>
+
+    <!-- 🔥 GRID (ALL CARDS INSIDE) -->
+    <div class="card-grid">
+
+        <!-- Card 1 -->
+        <div class="event-card">
+            <h3>Latest Updates</h3>
+            <p>Industrial Pollution and Control Technologies</p>
+            <p>🌍 Hydrogen Tech Seminar Recap</p>
+            <p>☀️ Solar Workshop Success (Feb 2025)</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="event-card">
+            <h3>Latest Updates</h3>
+            <p>More updates coming soon...</p>
+            <br>  
+        </div>
+
+        <!-- Card 3 -->
+        <div class="event-card">
+            <img src="logo1.png" class="event-img" alt="Event">
+            <h3>Tech Workshop</h3>
+            <p>Explore AI, robotics, and innovation with experts.</p>
+            <br>
+            <a href="#" class="btn">Join Now</a>
+            <br>
+        </div>
+
+        <!-- Card 4 -->
+
+                <div class="event-card">
+                <img src="logo1.png" class="event-img" alt="Event">
+
+                <h3>Industrial Visit MAHAGENCO Power Plant, Uran</h3>
+                <h4> You are invited to an Industrial Visit</h4> 
+                <p>
+                        <strong>Date:</strong> 4th May 2026<br>
+                        <strong>Time:</strong> 10:00 AM – 5:00 PM<br>
+                        <strong>Venue:</strong> MAHAGENCO Power Plant, Uran
+                    </p>
+                <p>🔹 Attendance is compulsory for TE students.</p>
+            <p>🔹 SE & BE students open participation, limited seats.</p>
+           
+            <p>Looking forward to your active participation!</p>
+            ⏰ Deadline: Tomorrow 12 PM !!</p>
+            <br>    <a href="https://docs.google.com/forms/d/e/1FAIpQLSciHvgKtJy_iq-cInrBF4SrIT2HeYMdZGEP3CqneMZUmeFa4g/viewform" class="btn">Register Now</a>
+            </div>
+
+
+    </div>
+
+</section>
+
+<!-- POPUP -->
+<div class="popup-overlay" id="popup">
+    <div class="popup-box">
+        <span class="close-btn" onclick="closePopup()">×</span>
+        <h3>New Event Alert</h3>
+        <p>Join our upcoming Renewable Energy Innovation Camp!</p>
+        <br>
+        <a href="events.html" class="btn">View Details</a>
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    document.getElementById("nav-links").classList.toggle("active");
+}
+
+window.onload = function () {
+    setTimeout(() => {
+        document.getElementById("popup").classList.add("show");
+    }, 1200);
+};
+
+function closePopup() {
+    document.getElementById("popup").classList.remove("show");
+}
+</script>
+
+</body>
+</html>
